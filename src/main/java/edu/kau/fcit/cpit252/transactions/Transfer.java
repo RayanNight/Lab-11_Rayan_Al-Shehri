@@ -2,7 +2,7 @@ package edu.kau.fcit.cpit252.transactions;
 
 import java.util.Scanner;
 
-public class Transfer {
+public class Transfer extends Transaction {
 
     private String accountNumber;
     private double amount;
@@ -12,7 +12,6 @@ public class Transfer {
         this.amount = amount;
     }
 
-   
     public boolean showDialog() {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Transferring money? (y|n) ");

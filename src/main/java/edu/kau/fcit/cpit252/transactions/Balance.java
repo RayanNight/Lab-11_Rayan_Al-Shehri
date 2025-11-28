@@ -2,7 +2,7 @@ package edu.kau.fcit.cpit252.transactions;
 
 import java.util.Scanner;
 
-public class Balance {
+public class Balance extends Transaction {
     private double balance;
 
     public Balance(double balance) {
@@ -14,6 +14,7 @@ public class Balance {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Balance Inquiry? (y|n) ");
         String answer = scanner.next();
+
         if (answer.contains("y")) {
             return true;
         }
